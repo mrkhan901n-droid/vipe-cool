@@ -1783,7 +1783,7 @@
         <div id="productGrid" class="product-grid"></div>
 
         <div id="showMoreWrap" class="show-more-wrap">
-          <button id="showMoreBtn" class="btn-secondary" onclick="toggleShowAll()">Show more products (34 left)</button>
+          <button id="showMoreBtn" class="btn-secondary" onclick="toggleShowAll()">Show more products (180 left)</button>
         </div>
       </div>
     </section>
@@ -2209,7 +2209,7 @@
     }
 
    // =========================================================
-// 2. PRODUCT CATALOG (39 MANUAL + 61 AUTO-GENERATED = 100 PRODUCTS)
+// 2. PRODUCT CATALOG (39 MANUAL + 161 AUTO-GENERATED = 200 PRODUCTS)
 // =========================================================
 const BRAND_FILTERS = [
   "All",
@@ -2742,43 +2742,44 @@ const BASE_PRODUCTS = [
 ];
 
 // =========================================================
-// AUTO-GENERATOR: ID 40 SE ID 100 TAK WORKING IMAGE LINKS KE SAATH
+// AUTO-GENERATOR: ID 40 SE ID 200 TAK ACTUAL PRODUCT IMAGES KE SAATH
 // =========================================================
 const GENERATED_PRODUCTS = (() => {
+  // Har model ke saath uski exact matching local product image (/imageX.webp) mapped hai
   const models = [
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D2", puffs: "20,000", price: 2100, mrp: 2500, cat: "Disposable Vapes", bg: "0f172a", fg: "38bdf8" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D3", puffs: "25,000", price: 2300, mrp: 2800, cat: "Disposable Vapes", bg: "064e3b", fg: "34d399" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D3 Pro", puffs: "30,000", price: 2500, mrp: 2900, cat: "Disposable Vapes", bg: "1e1b4b", fg: "818cf8" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D4", puffs: "30,000", price: 2500, mrp: 2900, cat: "Disposable Vapes", bg: "3b0764", fg: "e879f9" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D5", puffs: "35,000", price: 2600, mrp: 3000, cat: "Disposable Vapes", bg: "4c0519", fg: "fb7185" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D6", puffs: "35,000", price: 2600, mrp: 3000, cat: "Disposable Vapes", bg: "042f2e", fg: "2dd4bf" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D8", puffs: "40,000", price: 2700, mrp: 3100, cat: "Disposable Vapes", bg: "172554", fg: "60a5fa" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D10", puffs: "40,000", price: 2750, mrp: 3150, cat: "Disposable Vapes", bg: "14532d", fg: "4ade80" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D12", puffs: "45,000", price: 2800, mrp: 3200, cat: "Disposable Vapes", bg: "31102f", fg: "f472b6" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D15", puffs: "50,000", price: 2900, mrp: 3300, cat: "Disposable Vapes", bg: "431407", fg: "fb923c" },
-    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D20", puffs: "50,000", price: 2950, mrp: 3400, cat: "Disposable Vapes", bg: "083344", fg: "22d3ee" },
-    { brand: "Elf Bar", series: "Elf Bar Ice King", model: "Elf Bar Ice King", puffs: "30,000", price: 2550, mrp: 2900, cat: "Disposable Vapes", bg: "0c4a6e", fg: "7dd3fc" },
-    { brand: "Elf Bar", series: "Elf Bar MoonNight", model: "Elf Bar MoonNight", puffs: "40,000", price: 2650, mrp: 2950, cat: "Disposable Vapes", bg: "1e1b4b", fg: "c084fc" },
-    { brand: "Elf Bar", series: "Elf Bar TRIO", model: "Elf Bar TRIO 40K", puffs: "40,000", price: 2700, mrp: 2900, cat: "Disposable Vapes", bg: "022c22", fg: "10b981" },
-    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Crystal", puffs: "25,000", price: 2350, mrp: 2750, cat: "Disposable Vapes", bg: "164e63", fg: "67e8f9" },
-    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Galaxy", puffs: "30,000", price: 2500, mrp: 2900, cat: "Disposable Vapes", bg: "2e1065", fg: "a78bfa" },
-    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Phantom", puffs: "35,000", price: 2600, mrp: 3000, cat: "Disposable Vapes", bg: "18181b", fg: "a1a1aa" },
-    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Ultra", puffs: "40,000", price: 2700, mrp: 3100, cat: "Disposable Vapes", bg: "1e3a8a", fg: "fbbf24" },
-    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Max", puffs: "45,000", price: 2800, mrp: 3200, cat: "Disposable Vapes", bg: "065f46", fg: "6ee7b7" },
-    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Pro Max", puffs: "50,000", price: 2950, mrp: 3400, cat: "Disposable Vapes", bg: "27272a", fg: "facc15" },
-    { brand: "Geek Bar", series: "Geek Bar", model: "Geek Bar Pulse X", puffs: "25,000", price: 2450, mrp: 2850, cat: "Disposable Vapes", bg: "450a0a", fg: "f87171" },
-    { brand: "Geek Bar", series: "Geek Bar", model: "Geek Bar Pulse", puffs: "15,000", price: 2100, mrp: 2450, cat: "Disposable Vapes", bg: "422006", fg: "fbbf24" },
-    { brand: "Vozol", series: "Vozol", model: "Vozol Vista 20K", puffs: "20,000", price: 2250, mrp: 2600, cat: "Disposable Vapes", bg: "064e3b", fg: "a7f3d0" },
-    { brand: "Vozol", series: "Vozol", model: "Vozol Gear Power", puffs: "20,000", price: 2250, mrp: 2600, cat: "Disposable Vapes", bg: "1f2937", fg: "34d399" },
-    { brand: "IGET", series: "IGET", model: "IGET Bar Plus", puffs: "6,000", price: 1650, mrp: 1950, cat: "Pod Systems", bg: "1e293b", fg: "38bdf8" },
-    { brand: "IGET", series: "IGET", model: "IGET Flare B10000", puffs: "10,000", price: 1850, mrp: 2200, cat: "Disposable Vapes", bg: "312e81", fg: "a5b4fc" },
-    { brand: "Nasty Bar", series: "Nasty Bar", model: "Nasty Bar DX20i", puffs: "20,000", price: 2200, mrp: 2500, cat: "Disposable Vapes", bg: "052e16", fg: "86efac" },
-    { brand: "Yuoto", series: "Yuoto", model: "Yuoto Thanos", puffs: "5,000", price: 1450, mrp: 1750, cat: "Disposable Vapes", bg: "3b0764", fg: "d8b4fe" },
-    { brand: "Lost Mary", series: "Lost Mary", model: "Lost Mary MO20000", puffs: "20,000", price: 2350, mrp: 2700, cat: "Disposable Vapes", bg: "500724", fg: "f472b6" },
-    { brand: "Oxbar", series: "Oxbar", model: "Oxbar Magic Maze 2.0", puffs: "30,000", price: 2450, mrp: 2850, cat: "Disposable Vapes", bg: "172554", fg: "93c5fd" },
-    { brand: "Al Fakher", series: "Al Fakher", model: "Al Fakher Crown Bar", puffs: "15,000", price: 2150, mrp: 2500, cat: "Disposable Vapes", bg: "451a03", fg: "fcd34d" },
-    { brand: "IQOS", series: "IQOS Terea", model: "IQOS TEREA Carton", puffs: "200 Sticks", price: 4850, mrp: 5450, cat: "Nicotine Salts", bg: "1c1917", fg: "d6d3d1" },
-    { brand: "IQOS", series: "IQOS Iluma", model: "IQOS ILUMA Kit", puffs: "Smartcore", price: 8900, mrp: 10200, cat: "Vape Kits", bg: "0f172a", fg: "cbd5e1" }
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D2", puffs: "20,000", price: 2100, mrp: 2500, cat: "Disposable Vapes", img: "/image21.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D3", puffs: "25,000", price: 2300, mrp: 2800, cat: "Disposable Vapes", img: "/image22.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D3 Pro", puffs: "30,000", price: 2500, mrp: 2900, cat: "Disposable Vapes", img: "/image23.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D4", puffs: "30,000", price: 2500, mrp: 2900, cat: "Disposable Vapes", img: "/image24.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D5", puffs: "35,000", price: 2600, mrp: 3000, cat: "Disposable Vapes", img: "/image25.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D6", puffs: "35,000", price: 2600, mrp: 3000, cat: "Disposable Vapes", img: "/image26.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D8", puffs: "40,000", price: 2700, mrp: 3100, cat: "Disposable Vapes", img: "/image27.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D10", puffs: "40,000", price: 2750, mrp: 3150, cat: "Disposable Vapes", img: "/image28.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D12", puffs: "45,000", price: 2800, mrp: 3200, cat: "Disposable Vapes", img: "/image29.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D15", puffs: "50,000", price: 2900, mrp: 3300, cat: "Disposable Vapes", img: "/image30.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Raya", model: "Elf Bar Raya D20", puffs: "50,000", price: 2950, mrp: 3400, cat: "Disposable Vapes", img: "/image31.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Ice King", model: "Elf Bar Ice King", puffs: "30,000", price: 2550, mrp: 2900, cat: "Disposable Vapes", img: "/image32.webp" },
+    { brand: "Elf Bar", series: "Elf Bar MoonNight", model: "Elf Bar MoonNight", puffs: "40,000", price: 2650, mrp: 2950, cat: "Disposable Vapes", img: "/image33.webp" },
+    { brand: "Elf Bar", series: "Elf Bar TRIO", model: "Elf Bar TRIO 40K", puffs: "40,000", price: 2700, mrp: 2900, cat: "Disposable Vapes", img: "/image4.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Crystal", puffs: "25,000", price: 2350, mrp: 2750, cat: "Disposable Vapes", img: "/image34.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Galaxy", puffs: "30,000", price: 2500, mrp: 2900, cat: "Disposable Vapes", img: "/image35.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Phantom", puffs: "35,000", price: 2600, mrp: 3000, cat: "Disposable Vapes", img: "/image36.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Ultra", puffs: "40,000", price: 2700, mrp: 3100, cat: "Disposable Vapes", img: "/image37.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Max", puffs: "45,000", price: 2800, mrp: 3200, cat: "Disposable Vapes", img: "/image38.webp" },
+    { brand: "Elf Bar", series: "Elf Bar Series", model: "Elf Bar Pro Max", puffs: "50,000", price: 2950, mrp: 3400, cat: "Disposable Vapes", img: "/image39.webp" },
+    { brand: "Geek Bar", series: "Geek Bar", model: "Geek Bar Pulse X", puffs: "25,000", price: 2450, mrp: 2850, cat: "Disposable Vapes", img: "/image8.webp" },
+    { brand: "Geek Bar", series: "Geek Bar", model: "Geek Bar Pulse", puffs: "15,000", price: 2100, mrp: 2450, cat: "Disposable Vapes", img: "/image10.webp" },
+    { brand: "Vozol", series: "Vozol", model: "Vozol Vista 20K", puffs: "20,000", price: 2250, mrp: 2600, cat: "Disposable Vapes", img: "/image12.webp" },
+    { brand: "Vozol", series: "Vozol", model: "Vozol Gear Power", puffs: "20,000", price: 2250, mrp: 2600, cat: "Disposable Vapes", img: "/image14.webp" },
+    { brand: "IGET", series: "IGET", model: "IGET Bar Plus", puffs: "6,000", price: 1650, mrp: 1950, cat: "Pod Systems", img: "/image15.webp" },
+    { brand: "IGET", series: "IGET", model: "IGET Flare B10000", puffs: "10,000", price: 1850, mrp: 2200, cat: "Disposable Vapes", img: "/image16.webp" },
+    { brand: "Nasty Bar", series: "Nasty Bar", model: "Nasty Bar DX20i", puffs: "20,000", price: 2200, mrp: 2500, cat: "Disposable Vapes", img: "/image20.webp" },
+    { brand: "Yuoto", series: "Yuoto", model: "Yuoto Thanos", puffs: "5,000", price: 1450, mrp: 1750, cat: "Disposable Vapes", img: "/image6.webp" },
+    { brand: "Lost Mary", series: "Lost Mary", model: "Lost Mary MO20000", puffs: "20,000", price: 2350, mrp: 2700, cat: "Disposable Vapes", img: "/image9.webp" },
+    { brand: "Oxbar", series: "Oxbar", model: "Oxbar Magic Maze 2.0", puffs: "30,000", price: 2450, mrp: 2850, cat: "Disposable Vapes", img: "/image11.webp" },
+    { brand: "Al Fakher", series: "Al Fakher", model: "Al Fakher Crown Bar", puffs: "15,000", price: 2150, mrp: 2500, cat: "Disposable Vapes", img: "/image13.webp" },
+    { brand: "IQOS", series: "IQOS Terea", model: "IQOS TEREA Carton", puffs: "200 Sticks", price: 4850, mrp: 5450, cat: "Nicotine Salts", img: "/image17.webp" },
+    { brand: "IQOS", series: "IQOS Iluma", model: "IQOS ILUMA Kit", puffs: "Smartcore", price: 8900, mrp: 10200, cat: "Vape Kits", img: "/image19.webp" }
   ];
 
   const flavors = [
@@ -2795,11 +2796,10 @@ const GENERATED_PRODUCTS = (() => {
   const ratings = ["4.7", "4.8", "4.9", "5.0"];
   const list = [];
 
-  for (let id = 40; id <= 100; id++) {
+  for (let id = 40; id <= 200; id++) {
     const m = models[(id - 40) % models.length];
     const flavor = flavors[Math.floor((id - 40) / models.length) % flavors.length];
     const discountPct = Math.round(((m.mrp - m.price) / m.mrp) * 100);
-    const labelText = encodeURIComponent(`${m.model}\n${flavor}\n(${m.puffs} Puffs)`);
 
     list.push({
       id: id,
@@ -2812,17 +2812,16 @@ const GENERATED_PRODUCTS = (() => {
       price: m.price,
       mrp: m.mrp,
       discount: `-${discountPct}%`,
-      // 100% Working HTTPS Image URL with Product Title & Theme Colors
-      image: `https://placehold.co/600x600/${m.bg}/${m.fg}.webp?text=${labelText}`
+      // Actual device image mapped directly to its matching model photo!
+      image: m.img
     });
   }
 
   return list;
 })();
 
-// Final Combined Array: Total 100 Products (ID 1 to ID 100)
+// Final Combined Array: Total 200 Products (ID 1 to ID 200)
 const PRODUCTS = [...BASE_PRODUCTS, ...GENERATED_PRODUCTS];
-
 
 
 
